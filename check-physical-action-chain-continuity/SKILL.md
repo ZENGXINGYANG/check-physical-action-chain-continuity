@@ -19,19 +19,19 @@ Distilled from practical lessons in catching continuity breaks that read natural
 
 - List what each character knows and write where that knowledge came from, such as seeing it, being told it, or reading it in the draft.
 
-- Flag a character's stated knowledge when its source is inconsistent with the draft or cannot reasonably be inferred.
+- Flag a passage where a character states a detail that the draft never shows that character seeing, hearing, or reading.
 
 ## Check every action for its enabling step
 
 - Read each physical action in order and ask what must happen first, such as uncapping a pen before writing with it or pouring water before drinking it.
 
-- Flag an action when its enabling step contradicts the draft or cannot reasonably be inferred.
+- Flag an action whose enabling step is missing from the draft, even when the action itself reads naturally on its own.
 
-- Compare each object state with its last stated state and flag a change that contradicts the draft or cannot reasonably be inferred.
+- Compare each object state with its last stated state and flag a change that contradicts the draft or cannot reasonably be inferred, such as a cap that is tightened twice with no uncapping between the two tightenings.
 
-- Compare each quantity with its last stated quantity and flag a change that contradicts the draft or cannot reasonably be inferred.
+- Compare each quantity with its last stated quantity and flag a change that contradicts the draft or cannot reasonably be inferred, such as a cup that holds half a cup of water in one paragraph and a full cup in the next.
 
-- Compare each location with its last stated location and flag a move that contradicts the draft or cannot reasonably be inferred.
+- Compare each location with its last stated location and flag a move that contradicts the draft or cannot reasonably be inferred, such as a magnifier that is back on its tray in one paragraph and in a hand in the next, with no pickup in between.
 
 ## Re-check after each revision
 
